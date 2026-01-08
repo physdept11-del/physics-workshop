@@ -22,7 +22,7 @@ function updateRegistrationCount() {
     
     // جلب البيانات المحفوظة
     const submissions = JSON.parse(localStorage.getItem('workshop_submissions') || '[]');
-    const baseCount = 47; // عدد افتراضي
+    const baseCount = 250; // عدد افتراضي
     countElement.textContent = submissions.length + baseCount;
 }
 
